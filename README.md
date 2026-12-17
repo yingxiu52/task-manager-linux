@@ -100,4 +100,3 @@ PERFORMANCE_VM_NOTES.md          Giới hạn số liệu trong Ubuntu/VirtualBo
 ## Kiểm tra tự động
 
 Repo hiện chưa có bộ automated test. Giao diện, quyền systemd và khả năng đọc số liệu phần cứng cần được xác nhận trực tiếp trong Ubuntu VM.
-
